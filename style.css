@@ -47,6 +47,22 @@ body {
   overflow-x: hidden;
 }
 
+.service-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.service-card-link:hover {
+  transform: translateY(-8px);
+}
+
+.service-card {
+  cursor: pointer;
+  height: 100%;
+}
+
 a {
   text-decoration: none;
   color: inherit;
